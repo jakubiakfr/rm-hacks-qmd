@@ -1,4 +1,5 @@
 AFFECT [[2328484894988065446]]
+    IMPORT xofm.libs.devicescreen 1.0
     TRAVERSE [[8397788359424131273]]
         ; Replaced wholesale: qmldiff cannot REBUILD a function with a destructured parameter (body mirrors stock 3.29.0.153).
         REPLACE [[7713401573498017]] WITH {
@@ -51,6 +52,20 @@ AFFECT [[2328484894988065446]]
                 }
             }
         END TRAVERSE
+        LOCATE AFTER ALL INSERT {
+            function rmhOpenNewQuickSheet() {
+                const quickSheets = LibraryController.quickSheets();
+                if (!quickSheets) {
+                    ~&7083121450889&~;
+                }
+                const lastPage = () => ~&7713401573498017&~({ ~&8399386052748489877&~: quickSheets.id, ~&6504167078&~: quickSheets.pageCount - 1 });
+                if (quickSheets.hasContentsOnPage(quickSheets.pageCount - 1)) {
+                    DocumentController.addPageWithTemplateAndPageSize(quickSheets.id, -1, "Blank", DeviceScreenInfo.paperSize, lastPage);
+                } ~&6503784146&~ {
+                    lastPage();
+                }
+            }
+        }
     END TRAVERSE
 END AFFECT
 
