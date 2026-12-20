@@ -1,5 +1,6 @@
 ; rm-hacks-qmd v0.0.11-pre6
 VERSION 3.29.0.153
+VERSION 3.29.1.0
 
 LOAD rmHacks/base/global.qmd
 LOAD rmHacks/base/settings.qmd
