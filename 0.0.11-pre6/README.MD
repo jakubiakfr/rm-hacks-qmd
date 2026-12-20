@@ -1,6 +1,6 @@
 # rm-hacks-qmd v0.0.11-pre6
 
-Port of 0.0.11-pre5 to reMarkable OS 3.29.0.153 (Qt 6.10). Tested on rM2.
+Port of 0.0.11-pre5 to reMarkable OS 3.29.0.153 and 3.29.1.0 (Qt 6.10). Tested on rM2.
 
 Current state of the port:
 
